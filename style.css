@@ -1,0 +1,34 @@
+#backToTopBtn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+
+  width: 56px;
+  height: 56px;
+
+  border: none;
+  padding: 0;
+
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+
+  cursor: pointer;
+  display: none;
+
+  z-index: 2147483647;
+  border-radius: 50%;
+
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+#backToTopBtn:hover {
+  transform: scale(1.08);
+  filter: brightness(1.1);
+}
+
+#backToTopBtn:active {
+  transform: scale(0.95);
+}

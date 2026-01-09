@@ -1,0 +1,29 @@
+{
+    "manifest_version": 3,
+    "name": "Back To Top Button",
+    "version": "1.0",
+    "description": "Adds a floating Back to Top button on every page.",
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "css": [
+                "style.css"
+            ]
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "button.png"
+            ],
+            "matches": [
+                "<all_urls>"
+            ]
+        }
+    ]
+}
